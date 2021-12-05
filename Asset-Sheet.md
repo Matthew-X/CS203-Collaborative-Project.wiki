@@ -1,0 +1,1 @@
+Example of Assets that will be used in the project:
